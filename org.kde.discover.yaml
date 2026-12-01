@@ -63,8 +63,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/discover-6.8.3.tar.xz
-        sha256: cfb851d648d634622ed7df686110678ecd915bc893f0dda5a59a4f94c4258807
+        url: https://download.kde.org/stable/plasma/6.8.4/discover-6.8.4.tar.xz
+        sha256: b6be40330dcdc09e84ff2597c443801a90f80c2a6ace0d23f7e1b6a7bc16c106
         x-checker-data:
           type: anitya
           project-id: 8761
